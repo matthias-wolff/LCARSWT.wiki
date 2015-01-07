@@ -1,11 +1,8 @@
-<!--[&gt; Summary](https://sourceforge.net/projects/lcars-wt)-->
-#LCARS Widget Toolkit#
-
 The LCARS widget toolkit supplies a pure Java API for programming graphical user interfaces in the Star Trek&trade; [LCARS](http://en.wikipedia.org/wiki/LCARS) look and feel. It is based on the [Abstract Window Toolkit (AWT)](http://en.wikipedia.org/wiki/Abstract_Window_Toolkit) and, partially, on the [Standard Widget Toolkit (SWT)](http://en.wikipedia.org/wiki/Standard_Widget_Toolkit).
 
 ##Getting Started##
 ####1. Download the demo####
-[[download_button]] Download the ZIP archive for your platform. In it you'll find a JAR file named <tt>lcarswt-&lt;version&gt;.&lt;platform&gt;.jar</tt> and a folder containing third party libraries LCARS-WT depends on.
+[Download](https://sourceforge.net/projects/lcars-wt) the ZIP archive for your platform. In it you'll find a JAR file named <tt>lcarswt-&lt;version&gt;.&lt;platform&gt;.jar</tt> and a folder containing third party libraries LCARS-WT depends on.
 
 ####2. Get the proper fonts####
 The authentic LCARS look largely depends on that typical ultra-narrow font. However, for legal reasons I cannot include it in the download package.
