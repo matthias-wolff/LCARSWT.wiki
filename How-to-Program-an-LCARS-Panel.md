@@ -2,7 +2,7 @@
 
 1. Check-out the project sources from <tt>https://github.com/matthias-wolff/LCARSWT.git</tt>
 + Build the project with MAVEN (additionally, all external libraries required for a manual build are contained in <tt>lcarswt-&lt;version&gt;.&lt;platform&gt;.jar</tt>)
-+ Install the Compacta LT Light and/or the Swiss911 UCm BT fonts (see section "Fonts" above).
++ Install the Compacta LT Light and/or the Swiss911 UCm BT fonts (see [[Getting Started]]).
 
 ####Coding####
 First: there is an LCARS screen (a virtual device running LCARS panels) and there are LCARS panels (graphical user interfaces running on LCARS screens). You do not need to care about the screen. You need to implement a panel which is straightforward: 
