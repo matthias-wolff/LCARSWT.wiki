@@ -2,7 +2,7 @@
 [Download](https://sourceforge.net/projects/lcars-wt) the latest ZIP archive for your platform. In it you'll find a JAR file named <tt>lcarswt-&lt;version&gt;.&lt;platform&gt;.jar</tt> and a folder containing third party libraries LCARSWT depends on.
 
 ####2. Get the proper fonts####
-The authentic LCARS look largely depends on that typical ultra-narrow font. However, for legal reasons I cannot include it in the download package.
+The authentic LCARS look largely depends on that typical ultra-narrow font&mdash;Compacta LT Light. However, for legal reasons I cannot include it in the download package.
 
 The original font used by LCARS panels is Compacta LT Light. It can be purchased from http://fonts.com or other font vendors. Alternatively you can use Swiss911 UCm BT which - to my knowledge - is available for free. The best display is achived when both fonts are installed (Compacta looks better for large text and Swiss911 is more legible for small text; the program will choose automatically).
 
