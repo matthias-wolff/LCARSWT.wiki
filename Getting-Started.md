@@ -1,5 +1,5 @@
 ####1. Download the demo####
-[Download](https://sourceforge.net/projects/lcars-wt) the latest ZIP archive for your platform. In it you'll find a JAR file named <tt>lcarswt-&lt;version&gt;.&lt;platform&gt;.jar</tt> and a folder containing third party libraries LCARS-WT depends on.
+[Download](https://sourceforge.net/projects/lcars-wt) the latest ZIP archive for your platform. In it you'll find a JAR file named <tt>lcarswt-&lt;version&gt;.&lt;platform&gt;.jar</tt> and a folder containing third party libraries LCARSWT depends on.
 
 ####2. Get the proper fonts####
 The authentic LCARS look largely depends on that typical ultra-narrow font. However, for legal reasons I cannot include it in the download package.
