@@ -3,3 +3,4 @@ The LCARS Widget Toolkit supplies a pure Java API for programming graphical user
 ####See also####
 * [[Getting Started]]
 * [[How to Program an LCARS Panel]]
+* [[Add LCARSWT to your Maven project]]
