@@ -19,7 +19,7 @@ First: there is an LCARS screen (a virtual device running LCARS panels) and ther
 + Add <tt>EEventListeners</tt> to the widgets to receive touch, hold, and other widget events. 
 + If you need to perform periodic GUI tasks, override <tt>fps1()</tt>, <tt>fps2()</tt>, <tt>fps10()</tt>, or/and <tt>fps25()</tt> which are called at the respective frame rate by the framework. You may, of course, also use timer tasks.
  
-The simplest coding example is found in <tt>de.tucottbus.kt.lcars.util.ShowcasePanel</tt> which showcases the widgets and color schemes. Somewhat more complex examples are <tt>de.tucottbus.kt.lcars.AudioLibraryPanel</tt> and <tt>de.tucottbus.kt.lcars.padd.WorldClockPanel</tt> each featuring a full-scale application. <tt>de.tucottbus.kt.lcars.ge.GoogleEarthPanel</tt> is the most advanced example. It shows how to embed an SWT browser in the LCARS screen.
+The simplest coding example is found in <tt>de.tucottbus.kt.lcars.util.ShowcasePanel</tt> which showcases the widgets and color schemes. Somewhat more complex examples are <tt>de.tucottbus.kt.lcars.AudioLibraryPanel</tt> and <tt>de.tucottbus.kt.lcars.padd.WorldClockPanel</tt> each featuring a full-scale application. <tt>de.tucottbus.kt.lcars.ge.GoogleEarthPanel</tt> is the most advanced example.
 
 ####Starting####
 Run <tt>de.tucottbus.kt.lcars.LCARS.main(String[])</tt> and your new panel should occur in the panel selection dialog. You can also add a main method to your panel class and start your panel from there (see coding examples).
