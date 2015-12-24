@@ -1,5 +1,5 @@
 ####1. Download the demo####
-[Download](https://sourceforge.net/projects/lcars-wt) the latest ZIP archive for your platform. In it you'll find a JAR file named <tt>lcarswt-&lt;version&gt;.&lt;platform&gt;.jar</tt> and a folder containing third party libraries LCARSWT depends on.
+[Download](https://github.com/matthias-wolff/LCARSWT/releases) the latest self-contained JAR `lcarswt-<version>.<yourplatform>-jar-with-dependencies.jar`
 
 ####2. Get the proper fonts####
 The authentic LCARS look largely depends on that typical ultra-narrow font&mdash;Compacta LT Light. As this font is commercial I cannot include it in the download package.
@@ -7,14 +7,14 @@ The authentic LCARS look largely depends on that typical ultra-narrow font&mdash
 Compacta LT Light can be purchased from http://fonts.com or other font vendors. Alternatively you can use Swiss911 UCm BT which - to my knowledge - is available for free. The best display is achived when both fonts are installed (Compacta looks better for large text and Swiss911 is more legible for small text; the program will choose automatically).
 
 ####3. Start the demo####
-Extract the ZIP archive and double-click the <tt>lcarswt-&lt;version&gt;.&lt;platform&gt;.jar</tt>. To start from the command prompt first change to the folder you unzipped the download in. Then type
+Double-click the archive *- or -* cd to the folder containing the archive and type
 
-    java -jar lcarswt-<version>.<platform>.jar
+    java -jar lcarswt-<version>.<yourplatform>-jar-with-dependencies.jar
     
 
 To start a particular panel, type
 
-    java -jar lcarswt-<version>.<platform>.jar --panel=<classname>
+    java -jar lcarswt-<version>.<yourplatform>-jar-with-dependencies.jar --panel=<classname>
     
 
 where <tt>&lt;classname&gt;</tt> can be one of the following:
@@ -28,6 +28,6 @@ where <tt>&lt;classname&gt;</tt> can be one of the following:
 
 There are further command line options. Enter
 
-    java -jar lcarswt-<version>.<platform>.jar --help
+    java -jar lcarswt-<version>.<yourplatform>-jar-with-dependencies.jar --help
 
 for the complete list.
