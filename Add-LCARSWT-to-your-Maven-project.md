@@ -5,7 +5,7 @@ We provide a maven repository for our LCARS Widget Toolkit so it is easy to add 
 	<dependency>
 		<groupId>de.tucottbus.kt.lcars</groupId>
 		<artifactId>lcarswt</artifactId>
-		<version>2.1.0-rc.2-SNAPSHOT</version>
+		<version>2.1.0-rc.3-SNAPSHOT</version>
 	</dependency>
 </dependencies>
 <repositories>
