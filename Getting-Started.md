@@ -1,12 +1,12 @@
-####1. Download the demo####
+###1. Download the demo
 [Download](https://github.com/matthias-wolff/LCARSWT/releases) the latest self-contained JAR `lcarswt-<version>.<yourplatform>-jar-with-dependencies.jar`
 
-####2. Get the proper fonts####
+###2. Get the proper fonts
 The authentic LCARS look largely depends on that typical ultra-narrow font&mdash;Compacta LT Light. As this font is commercial I cannot include it in the download package.
 
 Compacta LT Light can be purchased from http://fonts.com or other font vendors. Alternatively you can use Swiss911 UCm BT which - to my knowledge - is available for free. The best display is achived when both fonts are installed (Compacta looks better for large text and Swiss911 is more legible for small text; the program will choose automatically).
 
-####3. Start the demo####
+###3. Start the demo
 Double-click the archive *- or -* cd to the folder containing the archive and type
 
     java -jar lcarswt-<version>.<yourplatform>-jar-with-dependencies.jar
