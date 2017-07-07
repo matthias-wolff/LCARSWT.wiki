@@ -1,10 +1,10 @@
-####Workspace setup####
+### Workspace Setup
 
 1. Check-out the project sources from <tt>https://github.com/matthias-wolff/LCARSWT.git</tt>
 + Build the project with MAVEN (additionally, all external libraries required for a manual build are contained in <tt>lcarswt-&lt;version&gt;.&lt;platform&gt;.jar</tt>)
 + Install the Compacta LT Light and/or the Swiss911 UCm BT fonts (see [[Getting Started]]).
 
-####Coding####
+### Coding
 First: there is an LCARS screen (a virtual device running LCARS panels) and there are LCARS panels (graphical user interfaces running on LCARS screens). You do not need to care about the screen. You need to implement a panel which is straightforward: 
 
 1. Derive a main panel class from <tt>de.tucottbus.kt.lcars.MainPanel</tt>.
@@ -21,9 +21,9 @@ First: there is an LCARS screen (a virtual device running LCARS panels) and ther
  
 The simplest coding example is found in <tt>de.tucottbus.kt.lcars.util.ShowcasePanel</tt> which showcases the widgets and color schemes. Somewhat more complex examples are <tt>de.tucottbus.kt.lcars.AudioLibraryPanel</tt> and <tt>de.tucottbus.kt.lcars.padd.WorldClockPanel</tt> each featuring a full-scale application. <tt>de.tucottbus.kt.lcars.ge.GoogleEarthPanel</tt> is the most advanced example.
 
-####Starting####
+### Starting
 Run <tt>de.tucottbus.kt.lcars.LCARS.main(String[])</tt> and your new panel should occur in the panel selection dialog. You can also add a main method to your panel class and start your panel from there (see coding examples).
 
-####Design####
+### Design
 There are no official design guidelines I know of. To "catch the spirit" I recomment visiting Adge Cutler's wonderful website http://www.lcars.org.uk which features a comprehensive collection of LCARS panels from all Star Trek&trade; series. 
 
